@@ -1,0 +1,9 @@
+Cliente: Nery
+Pedido:
+- Hambúrguer - R$ 20.00
+- X-Salada - R$ 25.00
+- Batata Frita - R$ 12.00
+- Refrigerante - R$ 8.00
+- Suco - R$ 10.00
+Total: R$ 75.00
+--------------------------------
